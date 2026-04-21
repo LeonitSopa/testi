@@ -1,0 +1,5 @@
+Hello, World!
+Ky eshte rreshti i dyte ne filehandling.
+File Handling eshte nje prej pjeseve me te rendesishme ne programim! 
+
+Ky rresht u shtua ne file me metoden append

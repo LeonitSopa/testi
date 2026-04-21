@@ -1,0 +1,6 @@
+Shkollë,1800.0
+Ushqim,50.0
+Rekreacion,500.0
+Ushqim,100.0
+Shkollë,1800.0
+Rekreacion,400.0
